@@ -18,3 +18,4 @@
 .graph-card .chart{height:230px}.graph-card.compact .chart{height:190px}.chart circle[data-tooltip]{cursor:crosshair}
 .metric-chart{display:block;width:100%;height:100%}
 .metric-chart{display:block;width:100%;height:100%}
+.direction-section{display:block;width:100%;clear:both}.direction-section .graph-grid{display:grid;width:100%;grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
