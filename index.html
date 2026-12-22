@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>WebRTC Signal Desk</title><link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="hero"><div><p class="kicker">WEBRTC TROUBLESHOOTING</p><h1>Signal Desk</h1><p class="subtitle">Turn Chrome WebRTC dumps into a focused diagnosis.</p></div><div class="privacy">Local only · no uploads</div></header>
+    <section id="dropzone" class="dropzone"><input id="file" type="file" multiple hidden><div class="drop-icon">↥</div><h2>Drop a WebRTC dump here</h2><p>Supports <code>webrtc_internals_dump</code>, <code>rtcstats_dump</code>, and gzip files.</p><button id="choose" class="primary">Choose dump files</button><p id="drop-status" class="muted"></p></section>
+    <section id="desk" hidden>
+      <div class="source-row"><div><span class="live-dot"></span><span id="source-name">Imported dump</span><span id="source-meta" class="muted"></span></div><button id="new-import" class="secondary">Import another</button></div>
+      <div class="toolbar"><label for="connection">Peer connection</label><select id="connection"></select><button id="copy" class="secondary">Copy diagnosis</button></div>
+      <section id="cards" class="cards"></section>
+      <section class="layout"><div class="main-panel"><nav class="tabs"><button class="tab active" data-tab="overview">Overview</button><button class="tab" data-tab="inbound">Received media</button><button class="tab" data-tab="outbound">Sent media</button><button class="tab" data-tab="route">Route</button><button class="tab" data-tab="graphs">Graphs</button><button class="tab" data-tab="timeline">Timeline</button></nav><div id="panel-content"></div></div><aside class="insight-panel"><div class="panel-title"><h2>What stands out</h2><span id="health-pill" class="pill">—</span></div><div id="insights"></div></aside></section>
+    </section>
+  </main>
+  <script src="dashboard.js"></script>
+</body></html>

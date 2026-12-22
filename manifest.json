@@ -1,0 +1,50 @@
+{
+  "manifest_version": 3,
+  "name": "WebRTC Internals Brief",
+  "version": "0.2.0",
+  "description": "Live WebRTC stats for normal web pages, plus WebRTC Internals export support.",
+  "permissions": [
+    "tabs",
+    "storage",
+    "debugger",
+    "scripting"
+  ],
+  "action": {
+    "default_title": "WebRTC Internals Brief",
+    "default_popup": "popup.html"
+  },
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "http://*/*",
+        "https://*/*"
+      ],
+      "js": [
+        "page-hook.js"
+      ],
+      "run_at": "document_start",
+      "world": "MAIN",
+      "all_frames": true
+    },
+    {
+      "matches": [
+        "http://*/*",
+        "https://*/*"
+      ],
+      "js": [
+        "bridge.js"
+      ],
+      "run_at": "document_start",
+      "world": "ISOLATED",
+      "all_frames": true
+    }
+  ],
+  "host_permissions": [
+    "http://*/*",
+    "https://*/*"
+  ]
+}

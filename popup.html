@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>WebRTC Internals Brief</title><link rel="stylesheet" href="popup.css"></head>
+<body>
+  <main class="app">
+    <header class="topbar"><div><p class="eyebrow">CHROME DIAGNOSTICS</p><h1>WebRTC Internals Brief</h1></div><button id="refresh" class="icon-button" title="Refresh">↻</button></header>
+    <section id="notice" class="notice"></section><input id="import-file" type="file" hidden>
+    <section id="dashboard" hidden>
+      <div class="context"><span class="pulse"></span><span id="connection-label">Inspecting active page</span><span class="muted" id="captured-at"></span></div>
+      <div class="toolbar"><span class="toolbar-label">Selected connection</span><span id="peer-select" class="peer-value">Native page selection</span><button id="import-open" class="secondary">Import dump</button><button id="copy" class="secondary">Copy summary</button></div>
+      <div id="summary" class="grid"></div>
+      <section class="panel"><div class="panel-head"><h2>Key stats</h2><span class="muted">Latest values visible in the page</span></div><div id="stats" class="stats"></div></section>
+      <section class="panel"><div class="panel-head"><h2>Signals to check</h2></div><div id="signals" class="signals"></div></section>
+      <details class="raw"><summary>Raw page text</summary><pre id="raw"></pre></details>
+    </section>
+    <footer>Open <code>chrome://webrtc-internals/</code> and keep the target connection selected.</footer>
+  </main><script src="popup.js"></script>
+</body></html>
