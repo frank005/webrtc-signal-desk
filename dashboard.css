@@ -19,3 +19,4 @@
 .metric-chart{display:block;width:100%;height:100%}
 .metric-chart{display:block;width:100%;height:100%}
 .direction-section{display:block;width:100%;clear:both}.direction-section .graph-grid{display:grid;width:100%;grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.overview-section-title{font-size:15px;margin:20px 0 9px;border-top:1px solid var(--line);padding-top:14px}.overview-section-title:first-child{margin-top:0}
